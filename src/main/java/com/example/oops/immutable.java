@@ -53,11 +53,11 @@ final class Student7 {
 // Mutable
 
 class Collage4 {
+    String address;
     String name;
-    String collage;
 
     Collage4(String name, String address) {
         this.name = name;
-        this.collage = address;
+        this.address = address;
     }
 }
