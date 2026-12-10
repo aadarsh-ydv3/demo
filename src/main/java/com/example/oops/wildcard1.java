@@ -3,6 +3,8 @@ package com.example.oops;
 import java.util.ArrayList;
 import java.util.List;
 
+// Wildcard with upper bound (extendss)
+
 public class wildcard1 {
     public static void main(String[] args) {
         List<Dog5> dogs = new ArrayList<>();
