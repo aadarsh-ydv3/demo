@@ -12,5 +12,9 @@ public class predicate38 {
         Predicate<Integer> isOdd = isEven.negate();
 
         System.out.println(isOdd.test(55));
+
+        // and() ---> &&
+        // or() --->||
+        // negate() --> !
     }
 }
